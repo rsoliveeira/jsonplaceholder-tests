@@ -1,6 +1,6 @@
-import { api } from "../helpers/apiClient";
+import { api } from "../../helpers/apiClient";
 
-describe("Users - JSONPlaceholder", () => {
+describe("Users - integração", () => {
   test("GET /users/1 deve retornar usuário com schema válido", async () => {
     // Arrange
     const id = 1;
